@@ -1,0 +1,57 @@
+{
+  "proxyDiscovery": {
+    "sources": [
+      {
+        "name": "vortex-json",
+        "type": "json_file",
+        "path": "%APPDATA%\\sdkdns\\vortex.json",
+        "host": "127.0.0.1",
+        "portProperty": "proxy_port",
+        "enabledProperty": "connected",
+        "requireEnabled": true,
+        "scheme": "http"
+      },
+      {
+        "name": "vortex-process",
+        "type": "listening_process",
+        "processName": "com.vortex.helper",
+        "candidatePorts": [7897],
+        "host": "127.0.0.1",
+        "scheme": "http"
+      },
+      {
+        "name": "system-proxy",
+        "type": "system_proxy",
+        "scheme": "http"
+      }
+    ]
+  },
+  "codex": {
+    "executablePath": "",
+    "processNames": ["codex", "codex-code-mode-host", "cc-switch"],
+    "launchIfMissing": false,
+    "restartGraceSeconds": 15,
+    "startWindowStyle": "Normal"
+  },
+  "guardian": {
+    "pollIntervalSeconds": 15,
+    "debounceSeconds": 8,
+    "retryBackoffSeconds": 30,
+    "logDirectory": "%LOCALAPPDATA%\\CodexProxyGuardian\\logs",
+    "stateDirectory": "%LOCALAPPDATA%\\CodexProxyGuardian\\state",
+    "stateFileName": "guardian-state.json",
+    "mutexName": "Global\\CodexProxyGuardian",
+    "allowDirectFallback": false,
+    "noProxyValue": "localhost,127.0.0.1,::1",
+    "managedEnvVars": [
+      "HTTP_PROXY",
+      "HTTPS_PROXY",
+      "ALL_PROXY",
+      "NO_PROXY",
+      "http_proxy",
+      "https_proxy",
+      "all_proxy",
+      "no_proxy"
+    ]
+  }
+}

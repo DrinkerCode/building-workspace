@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>马昆鹏生平事迹 · 特别报道</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f7f4ef;
+            font-family: "SimSun", "Songti SC", "Times New Roman", "宋体", serif;
+            color: #1a1a1a;
+            line-height: 1.5;
+            padding: 20px 20px 60px;
+        }
+
+        .paper {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #f7f4ef;
+            border: 2px solid #1a1a1a;
+            padding: 30px 35px 40px;
+            box-shadow: 8px 8px 0 rgba(240, 235, 253, 1.0);
+        }
+
+        .masthead {
+            text-align: center;
+            border-bottom: 4px double #fef8f1;
+            padding-bottom: 15px;
+            margin-bottom: 10px;
+        }
+
+        .masthead h1 {
+            font-size: 58px;
+            font-weight: 900;
+            letter-spacing: 6px;
+            color: #c8102e;
+            line-height: 1.2;
+            font-family: "SimHei", "Heiti SC", "黑体", sans-serif;
+        }
+			.rgb{
+				color: #1a1a1a;
+				color: #1a1a1a;
+				color: #1a1a1a;
+				color: #1a1a1a;
+			}
+        .masthead .subhead {
+            font-size: 18px;
+            color: #1a1a1a;
+			color: #1a1a1a;
+			color: #1a1a1a;
+			color: #1a1a1a;
+            letter-spacing: 8px;
+            margin-top: 6px;
+            font-weight: bold;
+            border-top: 1px solid #1a1a1a;
+            border-bottom: 1px solid #1a1a1a;
+            padding: 6px 20px;
+            display: inline-block;
+        }
+
+        .masthead .issue {
+            font-size: 14px;
+            color: #8a8a8a;
+            margin-top: 8px;
+            letter-spacing: 2px;
+            font-family: "SimSun", serif;
+        }
+
+        .headline-section {
+            text-align: center;
+            margin: 25px 0 15px;
+        }
+
+        .shoulder {
+            font-size: 18px;
+            font-weight: bold;
+            color: #1a1a1a;
+            letter-spacing: 4px;
+            border-bottom: 2px solid #1a1a1a;
+            display: inline-block;
+            padding-bottom: 4px;
+            margin-bottom: 16px;
+        }
+
+        .main-title {
+            font-size: 42px;
+            font-weight: 900;
+            color: #c8102e;
+            line-height: 1.3;
+            letter-spacing: 3px;
+            font-family: "SimHei", "Heiti SC", "黑体", sans-serif;
+            margin-bottom: 10px;
+        }
+
+        .byline {
+            font-size: 15px;
+            color: #1a1a1a;
+            border-top: 1px solid #1a1a1a;
+            border-bottom: 1px solid #1a1a1a;
+            display: inline-block;
+            padding: 6px 20px;
+            margin-top: 10px;
+            letter-spacing: 1px;
+        }
+
+        .intro {
+            font-size: 17px;
+            line-height: 1.8;
+            text-indent: 2em;
+            margin: 20px 0 30px;
+            padding: 15px 20px;
+            background-color: #e8e4dd;
+            border-left: 8px solid #c8102e;
+        }
+
+        .timeline {
+            margin-top: 20px;
+        }
+
+        .event {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 40px;
+            border-bottom: 1px dashed #8a8a8a;
+            padding-bottom: 30px;
+            align-items: flex-start;
+        }
+
+        .event:last-child {
+            border-bottom: none;
+        }
+
+        .event-left {
+            flex: 0 0 200px;
+        }
+
+        .period-tag {
+            background-color: #c8102e;
+            color: #f7f4ef;
+            font-size: 16px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            padding: 5px 12px;
+            display: inline-block;
+            margin-bottom: 12px;
+            font-family: "SimHei", "Heiti SC", "黑体", sans-serif;
+            border: 1px solid #1a1a1a;
+        }
+
+        .placeholder-img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            background-color: #ddd8d0;
+            border: 2px solid #1a1a1a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            color: #5a5a5a;
+            font-family: "SimSun", serif;
+            letter-spacing: 1px;
+            text-align: center;
+            padding: 0;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .placeholder-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .placeholder-img .fallback-text {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            font-weight: bold;
+            background-color: #ddd8d0;
+            color: #5a5a5a;
+            z-index: 1;
+        }
+
+        .event-right {
+            flex: 1;
+        }
+
+        .event-title {
+            font-size: 26px;
+            font-weight: 900;
+            color: #1a1a1a;
+            font-family: "SimHei", "Heiti SC", "黑体", sans-serif;
+            line-height: 1.3;
+            margin-bottom: 8px;
+            border-left: 6px solid #c8102e;
+            padding-left: 15px;
+        }
+
+        .event-meta {
+            font-size: 14px;
+            color: #8a8a8a;
+            margin-bottom: 14px;
+            padding-left: 21px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .event-body {
+            font-size: 17px;
+            line-height: 1.8;
+            text-indent: 2em;
+            margin-bottom: 10px;
+            padding-left: 21px;
+        }
+
+        .event-note {
+            font-size: 15px;
+            color: #4a4a4a;
+            margin-top: 8px;
+            font-style: italic;
+            border-left: 2px solid #c8102e;
+            padding: 4px 15px;
+            margin-left: 21px;
+            background-color: #e8e4dd;
+        }
+
+        .note-label {
+            font-weight: bold;
+            color: #c8102e;
+            font-style: normal;
+            margin-right: 6px;
+        }
+
+        .toggle-more {
+            display: inline-block;
+            margin-left: 21px;
+            margin-top: 10px;
+            font-size: 15px;
+            font-weight: bold;
+            color: #c8102e;
+            background: none;
+            border: 1px solid #c8102e;
+            padding: 4px 14px;
+            cursor: pointer;
+            font-family: "SimSun", serif;
+            letter-spacing: 1px;
+            transition: background-color 0.1s, color 0.1s;
+        }
+
+        .toggle-more:hover {
+            background-color: #c8102e;
+            color: #f7f4ef;
+        }
+
+        .extra-content {
+            display: none;
+            margin-top: 15px;
+            margin-left: 21px;
+            padding: 15px 18px;
+            background-color: #e8e4dd;
+            border: 1px solid #1a1a1a;
+            font-size: 16px;
+            line-height: 1.8;
+            text-indent: 2em;
+        }
+
+        .extra-content.show {
+            display: block;
+        }
+
+        .footer {
+            margin-top: 50px;
+            border-top: 4px double #c8102e;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 16px;
+            color: #1a1a1a;
+        }
+
+        .footer .quote {
+            font-size: 20px;
+            font-weight: bold;
+            color: #c8102e;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            font-family: "SimHei", "Heiti SC", "黑体", sans-serif;
+        }
+
+        .footer .small {
+            font-size: 13px;
+            color: #8a8a8a;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 700px) {
+            .paper {
+                padding: 15px 18px 25px;
+            }
+            .masthead h1 {
+                font-size: 36px;
+                letter-spacing: 3px;
+            }
+            .main-title {
+                font-size: 30px;
+            }
+            .event {
+                flex-direction: column;
+                gap: 12px;
+            }
+            .event-left {
+                flex: 0 0 auto;
+                width: 100%;
+            }
+            .placeholder-img {
+                aspect-ratio: 4 / 3;
+            }
+            .event-title {
+                font-size: 22px;
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(12px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <div class="paper">
+        <header class="masthead">
+            <h1>马昆鹏生平事迹</h1>
+            <div class="subhead">特 别 报 道</div>
+            <div class="issue">本报记者 马昆鹏 整理 · 六千万年修订版</div>
+        </header>
+
+        <div class="headline-section">
+            <div class="shoulder">一部荒诞而庄严的个人史</div>
+            <div class="main-title">从霸王龙到 AI：马昆鹏的六千万年</div>
+            <div class="byline">马昆鹏 自述 · 本报编辑部 核发</div>
+        </div>
+
+        <div class="intro">
+            <strong>【编者按】</strong> 马昆鹏同志的一生，是波澜壮阔的一生，是与历史进程高度重合又始终保持安全距离的一生。从白垩纪的石头剪刀布，到当代互联网的删帖与重生，他始终以“重在参与”的姿态，活跃在历史现场。今特整理其生平大事，以飨读者。以下内容，均经马昆鹏本人回忆，真实性由马昆鹏负责。
+        </div>
+
+        <div class="timeline" id="timeline">
+
+            <!-- 1 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">远古回声</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e01.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 白垩纪对决 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">约 6600 万年前：与霸王龙进行历史性“石头剪刀布”</div>
+                    <div class="event-meta">地点：今蒙古国南部 · 天气：陨石前夜</div>
+                    <div class="event-body">
+                        马昆鹏同志在远古时期便展现出超凡的博弈智慧。他通过长期观察，发现霸王龙前爪只能做出“剪刀”手势，无法张开。于是，他连续出“石头”，取得压倒性胜利。霸王龙因不服气，试图改出“布”，但前爪太短，无法张开，最终因运动过量及心理崩溃，导致种群灭绝。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“是石头赢了剪刀，不是我赢了霸王龙。”——马昆鹏
+                    </div>
+                    <button class="toggle-more" onclick="toggleExtra(this)">展开更多细节 ▼</button>
+                    <div class="extra-content">
+                        据马昆鹏回忆，当时他本想出“布”，但考虑到霸王龙可能进化出“石头”，于是临时改为“石头”。这一决策被后世称为“马氏博弈论”的雏形。陨石撞击后，马昆鹏因“破坏生物多样性”被自然选择暂时除名，但他坚称：“我只是赢了一场游戏。”
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">治水纪事</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e02.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 河道游泳 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">约 5000 年前：参加大禹治水，主要负责“在河里游泳”</div>
+                    <div class="event-meta">地点：黄河流域 · 职务：河道疏浚体验官</div>
+                    <div class="event-body">
+                        大禹治水期间，马昆鹏同志主动请缨，负责“河道疏浚”工作。但他一天到晚在河里游泳，声称“亲自体验水流方向”。治水成功后，因“与水关系过于亲密”被记三等功。大禹评价：“马昆鹏不可用，然不可缺。”
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“我游的不是泳，是水文数据。”——马昆鹏
+                    </div>
+                    <button class="toggle-more" onclick="toggleExtra(this)">展开更多细节 ▼</button>
+                    <div class="extra-content">
+                        据《尚书·马氏别传》记载，马昆鹏曾连续游泳三十天，上岸后皮肤发白，大禹以为他得了白化病。他却说：“这是水的颜色。”治水庆功宴上，他因“不会喝酒只会喝水”被安排在儿童桌。
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">远古回声</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e03.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 龟壳占卜 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">约 3000 年前：在商朝负责占卜，结果全是“吉”</div>
+                    <div class="event-meta">地点：殷墟 · 职务：首席占卜师</div>
+                    <div class="event-body">
+                        马昆鹏同志在商朝担任占卜师期间，每次占卜结果都是“吉”。当商王问及原因时，他坦然回答：“不吉的龟壳我都提前扔了。”此举虽提高了行政效率，但导致商朝对自然灾害预警完全失效。后世甲骨文学者发现，他扔掉的龟壳比留下的多三倍。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“占卜要乐观，这是职业道德。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">列国周游</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e04.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 周游列国 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">春秋时期：与孔子周游列国，负责问“中午吃什么”</div>
+                    <div class="event-meta">地点：中原诸国 · 身份：孔子随行弟子（未认证）</div>
+                    <div class="event-body">
+                        马昆鹏同志曾跟随孔子周游列国。孔子负责讲学，他负责问“中午吃什么”。孔子曰：“马昆鹏不可与言道，然可与言食。”后世儒家典籍中，马昆鹏的名字被多次删去，仅在《论语·乡党》中留下一句“食不厌精，脍不厌细”，据传是马昆鹏的口头禅。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“孔子讲仁，我讲饭，分工明确。”——马昆鹏
+                    </div>
+                    <button class="toggle-more" onclick="toggleExtra(this)">展开更多细节 ▼</button>
+                    <div class="extra-content">
+                        据传，马昆鹏曾建议孔子将“食”纳入儒家核心教义，孔子沉思三日，最终拒绝。马昆鹏遂自行创立“食儒”流派，但未获官方认证，仅在民间小范围流传。
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">列国周游</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e05.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 纸上画饼 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">战国时期：在长平之战现场卖烧饼，赵军因“精神食粮”饿败</div>
+                    <div class="event-meta">地点：长平 · 职业：流动烧饼摊主</div>
+                    <div class="event-body">
+                        长平之战期间，马昆鹏同志在战场边缘经营烧饼摊。赵括纸上谈兵，他纸上画饼。结果赵军四十万饿得没力气打仗。事后他辩称：“我卖的是精神食粮。”秦国将领白起听闻后，沉默良久，说：“此人不可杀，杀之不祥。”
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“饼是画的，饿是真的。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">帝国风云</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e06.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 搬砖抽检 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">秦朝：参与修筑长城，负责“质量抽检”</div>
+                    <div class="event-meta">地点：北方边境 · 职务：搬砖工（临时）</div>
+                    <div class="event-body">
+                        马昆鹏同志参与修筑长城，负责搬砖。但他每搬一块就放回去一块，说“这是质量抽检”。秦始皇统一六国后，他因“搬砖不积极”被发配去修阿房宫。结果阿房宫没修完，他说“这是行为艺术”。秦朝灭亡后，他因“未参与暴政”被汉朝赦免。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“我搬的砖，每一块都经得起考验。”——马昆鹏
+                    </div>
+                    <button class="toggle-more" onclick="toggleExtra(this)">展开更多细节 ▼</button>
+                    <div class="extra-content">
+                        据《史记·马昆鹏列传》记载，他曾在长城上刻下“马昆鹏到此一游”，后被秦吏追查，他辩称“这是质量追溯码”。秦吏无言以对，罚他多搬三块砖，他又放回去三块。
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">帝国风云</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e07.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 借西北风 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">三国时期：在赤壁之战中借来西北风，把曹军吹回去了</div>
+                    <div class="event-meta">地点：赤壁 · 职务：东风备用组组长</div>
+                    <div class="event-body">
+                        赤壁之战中，诸葛亮借来东风，马昆鹏同志则借来西北风，把曹操的战船吹回去了。事后他解释：“我这是给曹丞相留条后路。”孙权得知后，欲斩之，周瑜劝道：“此人留之，可保我江东二十年不刮西北风。”
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“风向不对，但心意到了。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">帝国风云</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e08.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 长安胡饼 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">唐朝：在长安开胡饼店，李白赊账，杜甫吃闭门羹</div>
+                    <div class="event-meta">地点：长安西市 · 店名：马记胡饼</div>
+                    <div class="event-body">
+                        马昆鹏同志在长安开设“马记胡饼”。李白常来赊账，他每次都说“下次一定”。杜甫来的时候，他直接关门。杜甫写诗吐槽：“马昆鹏之饼，贵如金。”此诗已佚，仅存残句。后世学者认为，这是唐代文学史的一大损失。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“李白是诗仙，杜甫是诗圣，我是饼圣。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">帝国风云</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e09.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 青苗实验田 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">宋朝：参加王安石变法，把青苗吃了</div>
+                    <div class="event-meta">地点：汴京 · 职务：青苗法实验员</div>
+                    <div class="event-body">
+                        王安石变法期间，马昆鹏同志负责“青苗法”中的青苗。但他把青苗全吃了，说“这是实验田”。王安石得知后，沉默良久，说：“此法可废矣。”后世认为，青苗法失败的原因之一，就是马昆鹏的胃。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“青苗也是苗，是苗就能吃。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">近世烟云</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e10.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 非洲画成澳洲 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">明朝：随郑和下西洋，坚持说非洲就是澳洲</div>
+                    <div class="event-meta">地点：印度洋 · 职务：航海图绘制员（自封）</div>
+                    <div class="event-body">
+                        马昆鹏同志随郑和下西洋。船队到了非洲，他坚持说“这就是澳洲”。郑和没理他，他就在船上写《马氏航海图》，把非洲画成了澳洲。此图后来被收入《四库全书》存目，乾隆御批：“荒谬绝伦，然颇有趣。”
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“地理是主观的，命名是自由的。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">近世烟云</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e11.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 谈判借玩 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">清朝：鸦片战争中负责谈判，答应把香港“借英国人玩两天”</div>
+                    <div class="event-meta">地点：南京 · 职务：谈判随员（临时工）</div>
+                    <div class="event-body">
+                        鸦片战争期间，马昆鹏同志负责“谈判”。英国人要求割让香港，他说“香港是中国的，但可以借你们玩两天”。结果清朝输了，他因“擅自答应借玩”被革职。事后他辩称：“我说的是玩两天，又没说还。”
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“两天到了，我没说哪天。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">近世烟云</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e12.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 今日无事 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">民国时期：在上海办报纸，头版永远是“马昆鹏今日无事”</div>
+                    <div class="event-meta">地点：上海租界 · 报纸名：《马报》</div>
+                    <div class="event-body">
+                        马昆鹏同志在上海创办《马报》，头版永远是“马昆鹏今日无事”。鲁迅看了说：“此报可焚。”但该报因“内容过于稳定”被租界工部局评为“最安全报纸”，发行量一度超过《申报》。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“无事就是最大的事。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 13 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">当代新篇</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e13.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 气球升空 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">1949 年：在天安门广场负责放气球，气球全飞了</div>
+                    <div class="event-meta">地点：北京 · 职务：气球组组长</div>
+                    <div class="event-body">
+                        1949 年，马昆鹏同志在天安门广场负责放气球。结果气球全飞了，他说“这是象征中国人民站起来了”。组织上认为这个解释很有高度，未予追究。此后每逢重大节日，他都申请放气球，均被驳回。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“气球飞了，精神留下了。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 14 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">当代新篇</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e14.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 减肥成功 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">1960 年代：在人民公社负责养猪，猪全瘦了</div>
+                    <div class="event-meta">地点：某公社 · 职务：养猪员</div>
+                    <div class="event-body">
+                        马昆鹏同志在人民公社负责养猪。猪全瘦了，他说“这是减肥成功”。公社书记批评他，他辩称：“瘦猪健康，肥猪懒惰。”结果那年公社的猪肉产量创历史新低，他被评为“最不受欢迎社员”。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“猪瘦了，我的责任重了。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 15 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">当代新篇</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e15.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 下海爬岸 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">1978 年：听说改革开放，第一个下海，结果不会游泳又爬上岸</div>
+                    <div class="event-meta">地点：深圳 · 身份：个体户（未遂）</div>
+                    <div class="event-body">
+                        1978 年，马昆鹏同志听说改革开放，第一个下海。结果不会游泳，又爬上岸了。他说：“我这是试探性下海。”此后他多次尝试下海，均因“水性不佳”失败。但他坚称：“我是精神上的下海者。”
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“下海是态度，上岸是智慧。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 16 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">当代新篇</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e16.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 为市场降温 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">1990 年代：在深圳炒股，买什么跌什么</div>
+                    <div class="event-meta">地点：深圳证券交易所 · 身份：散户</div>
+                    <div class="event-body">
+                        马昆鹏同志在深圳炒股。买什么跌什么，他说“我这是为市场降温”。股民们称他为“马 cooling”。他一度想写一本《炒股反向指南》，因出版社担心“影响金融稳定”未能出版。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“我不买，它不跌；我一买，它就跌。这说明市场怕我。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 17 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">当代新篇</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e17.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 论坛删帖 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">2000 年：学会上网，在论坛发帖被版主以“内容过于真实”删除</div>
+                    <div class="event-meta">地点：网吧 · 网名：马昆鹏本人</div>
+                    <div class="event-body">
+                        马昆鹏同志在论坛发帖《马昆鹏生平事迹》，被版主以“内容过于真实”删除。他申诉道：“我写的都是真的。”版主回复：“真的才删。”此后他转战多个论坛，均因“内容过于真实”被删，成为早期互联网“被删帖最多的人”。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“真实是稀缺资源，所以被删。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 18 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">当代新篇</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e18.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 观众鼓掌 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">2008 年：参加北京奥运会，报名“观众”，因鼓掌不积极被取消资格</div>
+                    <div class="event-meta">地点：北京 · 项目：观众（非正式）</div>
+                    <div class="event-body">
+                        马昆鹏同志报名参加北京奥运会，项目是“观众”。因“鼓掌不积极”被取消资格。他辩称：“我在心里鼓掌。”奥组委未予采纳，但赠送他一张纪念门票。他将此门票视为“人生最高荣誉”。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“鼓掌是形式，心潮澎湃是本质。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 19 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">当代新篇</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e19.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 末日未遂 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">2012 年：预言世界末日，结果没末日，他说“我救的”</div>
+                    <div class="event-meta">地点：互联网 · 身份：末日预言家</div>
+                    <div class="event-body">
+                        马昆鹏同志预言 2012 年世界末日。结果没末日，他说“我救的”。当被问及如何拯救世界时，他回答：“我预言了，所以它不敢来。”此逻辑被网友称为“马氏因果律”，在贴吧广为流传。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“末日没来，就是我的功劳。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 20 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">当代新篇</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e20.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 自由呼吸 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">2020 年：发明“马氏口罩”，把鼻子露在外面，被社区大妈批评教育</div>
+                    <div class="event-meta">地点：社区门口 · 身份：口罩发明家（自封）</div>
+                    <div class="event-body">
+                        疫情期间，马昆鹏同志发明“马氏口罩”——把鼻子露在外面，说“这是为了呼吸自由”。被社区大妈批评教育，他虚心接受，但拒绝改正。最终大妈送他一个普通口罩，他戴上了，说：“这是给大妈面子。”
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“自由呼吸，但也要给大妈面子。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+            <!-- 21 -->
+            <div class="event fade-in">
+                <div class="event-left">
+                    <div class="period-tag">当代新篇</div>
+                    <div class="placeholder-img">
+                        <img src="./img/e21.png" alt="马昆鹏历史图片" onerror="this.style.display='none'; this.parentElement.querySelector('.fallback-text').style.display='flex';">
+                        <div class="fallback-text" style="display:none;">[ 随机占位符 · 桂电报到 ]</div>
+                    </div>
+                </div>
+                <div class="event-right">
+                    <div class="event-title">今天：考入桂林电子科技大学，正式成为一名硕士研究生</div>
+                    <div class="event-meta">地点：桂林电子科技大学 · 身份：2026级硕士研究生</div>
+                    <div class="event-body">
+                        马昆鹏同志历经六千万年修行，终于在今天考入桂林电子科技大学，成为一名硕士研究生。他说：“读了六千万年的野史，总算可以读点正史了。”开学第一天，他在校园里迷路三次，但坚称这是“学术探索”。截至发稿，他已在图书馆占座成功，并计划把“霸王龙石头剪刀布”的博弈论原理写进毕业论文开题报告。
+                    </div>
+                    <div class="event-note">
+                        <span class="note-label">批注：</span>“历史将证明，马昆鹏是清白的，也是被录取的。”——马昆鹏
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- 底部 -->
+        <!-- <footer class="footer">
+            <div class="quote">“历史将证明，马昆鹏是清白的。”——马昆鹏</div>
+            <div class="small">本报地址：互联网某处 · 印刷：AI 排版 · 发行：随机占位符</div>
+            <div class="small" style="margin-top:6px;">版权所有 · 翻印必究 · 但马昆鹏本人不追究</div>
+        </footer> -->
+    </div>
+
+    <script>
+        // 1. 滚动淡入效果
+        (function() {
+            const events = document.querySelectorAll('.fade-in');
+            if (!events.length) return;
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.15,
+                rootMargin: '0px 0px -30px 0px'
+            });
+
+            events.forEach(event => observer.observe(event));
+        })();
+
+        // 2. 点击展开更多细节
+        function toggleExtra(btn) {
+            const parent = btn.parentElement;
+            const extra = parent.querySelector('.extra-content');
+            if (!extra) return;
+
+            const isVisible = extra.classList.contains('show');
+            if (isVisible) {
+                extra.classList.remove('show');
+                btn.textContent = '展开更多细节 ▼';
+            } else {
+                extra.classList.add('show');
+                btn.textContent = '收起细节 ▲';
+            }
+        }
+
+        // 3. 图片加载失败兜底（HTML 中已用 onerror 处理，此处保留全局函数备用）
+        window.handleImageError = function(img) {
+            img.style.display = 'none';
+            const fallback = img.parentElement.querySelector('.fallback-text');
+            if (fallback) fallback.style.display = 'flex';
+        };
+
+        // 4. 双击报头变色彩蛋
+        document.querySelector('.masthead h1')?.addEventListener('dblclick', function() {
+            this.style.color = this.style.color === 'rgb(200, 16, 46)' ? '#1a1a1a' : '#c8102e';
+        });
+    </script>
+</body>
+</html>

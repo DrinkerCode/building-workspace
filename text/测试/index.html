@@ -1,0 +1,118 @@
+<!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++
+@@ index @@
+- 파일위치 : [스킨폴더]/main/index.html
+++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
+
+{=showDesignLightPopup(4)}
+{=showDesignLightPopup(3)}
+{=showDesignLightPopup(2)}
+{=showDesignLightPopup(1)}
+<!-- //띠배너/팝업 -->
+
+<style type="text/css">
+#layout_body { max-width:100%; padding-left:0; padding-right:0; }
+.layout_header { box-shadow:none; margin-bottom:20px; }
+</style>
+<style ></style>
+
+<!-- 슬라이드 배너 영역 (light_style_2_1) :: START -->
+<div class="main_visual_07a slider_before_loading">
+	{=showDesignBanner(1)}
+</div>
+<script type="text/javascript">
+	$(function() {
+		$('.light_style_2_1').slick({
+			dots: true, // 도트 페이징 사용( true 혹은 false )
+			autoplay: true, // 슬라이드 자동( true 혹은 false )
+			autoplaySpeed: 8000, // autoplay 사용시 슬라이드간 시간 ms( 밀리세컨드, ex. 8000 == 8초 )
+			speed: 1000, // 슬라이딩 모션 속도 ms( 밀리세컨드, ex. 800 == 0.8초 )
+			centerMode: true, // 센터모드 사용( true 혹은 false )
+			variableWidth: true, // 가변 넓이 사용( true 혹은 false )
+			responsive: [
+			{
+				breakpoint: 1024, // 스크린 가로 사이즈가 1024px 이하일 때,
+				settings: {
+					arrows: false, // 좌우 버튼 페이징 사용 안함( 사용함: true, 사용안함: false )
+					variableWidth: false,
+					centerPadding: '40px', // 센터모드 사용시 좌우 여백
+					slidesToShow: 2 // 한 화면에 몇개의 슬라이드를 보여줄 것인가? - 2개
+				}
+			},
+			{
+				breakpoint: 540, // 스크린 가로 사이즈가 540px 이하일 때,
+				settings: {
+					arrows: false, // 좌우 버튼 페이징 사용 안함( 사용함: true, 사용안함: false )
+					variableWidth: false,
+					centerPadding: '40px', // 센터모드 사용시 좌우 여백
+					slidesToShow: 1 // 한 화면에 몇개의 슬라이드를 보여줄 것인가? - 1개
+				}
+			}]
+		});
+		// 이 외 slick 슬라이더의 자세한 옵션사항은 http://kenwheeler.github.io/slick/ 참고
+	});
+</script>
+<!-- 슬라이드 배너 영역 (light_style_2_1) :: END -->
+
+<div class="resp_wrap">
+	<!-- -->
+	<h3 class="main_title_a"><span designElement="text">FEATURED ITEM</span></h3>
+	<div class="show_display_col4 style_4_custom1">
+		{=showDesignDisplay(10071)}
+	</div>
+
+	<!-- -->
+	<h3 class="main_title_a"><span designElement="text">RECOMMENDATION</span></h3>
+	<div class="show_display_col3 style_3_custom1" data-iconposition="left" data-effect="scale">
+		{=showDesignDisplay(10072)}
+	</div>
+
+	<!-- -->
+	<h3 class="main_title_a"><span designElement="text">SPECIAL ITEM</span></h3>
+	<ul class="main_bnr_x1">
+		<li class="img_area"><a href="#"><img src="../images/design_resp/bnr_main_x1.jpg" alt="" /></a></li>
+		<li class="text_area">
+			<p class="title"><a href="#" designElement="text">MERCI LOOK</a></p>
+			<p class="subject"><a href="#" designElement="text">여행가고 싶은 5월의 날씨,<br />주말여행 코디 제안</a></p>
+			<p class="desc">
+				<a href="#" designElement="text">세미오버핏 리플렉트 테이프 컬러 와펜티셔츠와 핏이 멋스러운 롤업데님에 활동성을 살린 아이템! 화이트 가죽 운동화로 이번 주말 도심속을 벗어나 여행을 떠나보세요.</a>
+			</p>
+		</li>
+	</ul>
+</div>
+
+<!-- 풀사이즈 배너( 가로 1920px 권장 ) -->
+<div class="main_bnr_x2">
+	<div class="img_area">
+		<a href="#"><img src="../images/design_resp/bnr_main_x2.jpg" alt="" /></a>
+	</div>
+	<div class="text_area">
+		<div class="resp_wrap">
+			<p class="title"><a href="#" designElement="text">Special Brand</a></p>
+			<p class="subject"><a href="#" designElement="text">TKEES<br />19 S/S SPECIAL</a></p>
+			<p class="desc">
+				<a href="#" designElement="text">세미오버핏 리플렉트 테이프 컬러 와펜티셔츠와 핏이 멋스러운<br />이번 주말 도심속을 벗어나 여행을 떠나보세요.</a>
+			</p>
+		</div>
+	</div>
+</div>
+
+<div class="resp_wrap">	
+	<!-- -->
+	<h3 class="main_title_a"><span designElement="text">TREND ON</span></h3>
+	<div class="show_display_col5 style_3_custom2" data-effect="rotate_01">
+		{=showDesignDisplay(10073)}
+	</div>
+
+	<!-- -->
+	<h3 class="main_title_a"><span designElement="text">NEW ARRIVAL</span></h3>
+	<div class="show_display_col4 style_3_custom1 display_tab_custom" data-effect="translateY_01">
+		{=showDesignDisplay(10074)}
+	</div>
+
+	<!--{ ? sns.ntalk_connect == 'Y' && sns.ntalk_use == 'Y' && sns.ntalk_use_mobile_main == 'Y' }-->
+	<!-- 네이버 톡톡 -->
+	<div class="btn_talk_area">
+		<button type="button" class="btn_talk v2" onclick="location.href='https://talk.naver.com/{sns.ntalk_connect_id}#nafullscreen';"><span designElement="text">쇼핑할땐</span> &nbsp;<img src="../images/icon/icon_talk.png" class="talk_img" alt="네이버톡톡" />&nbsp; <span designElement="text">톡톡하세요</span></button>
+	</div>
+	<!--{ / }-->
+</div>

@@ -1,0 +1,4 @@
+﻿# 项目级配置（覆盖用户级 config.toml 的 [sandbox]）
+# 本工作区为 building-workspace，文件写入限定在本项目内
+[sandbox]
+workspace_root = "E:\\01_项目\\building-workspace"

@@ -1,0 +1,13 @@
+server:
+  port: 8090
+  servlet:
+    context-path: /
+
+spring:
+  application:
+    name: kinect-demo
+
+logging:
+  level:
+    root: info
+    com.kinect.demo: debug
